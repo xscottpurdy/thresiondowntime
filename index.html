@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182b3a">
+  <title>Thresion Downtime</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/widgets.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to downtime tools</a>
+  <header class="hero">
+    <div class="hero__seal" aria-hidden="true">Θ</div>
+    <div>
+      <p class="overline">The Thresion Campaign</p>
+      <h1>Downtime</h1>
+      <p class="hero__intro">Accessible tools for the work heroes undertake between adventures.</p>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="Downtime sections"><div id="sectionNav"></div></nav>
+  <main id="main" class="app-main">
+    <aside class="campaign-note" aria-label="Campaign reminder">
+      <strong>Keep a campaign record.</strong>
+      <span>The standard item price roll may be made only once for the entire campaign. Save or copy the result.</span>
+    </aside>
+    <div id="playerWidgetGrid" class="widget-sections" aria-live="polite"></div>
+    <noscript><p class="status-message error">JavaScript must be enabled to use these downtime tools.</p></noscript>
+  </main>
+  <footer>Thresion Campaign · Downtime Record</footer>
+  <script src="assets/js/widgets.js"></script>
+  <script src="assets/js/thresion-widgets.js"></script>
+  <script src="assets/js/guided-widgets.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
